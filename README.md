@@ -25,7 +25,8 @@ A lightweight companion QGIS plugin that adds **15-language runtime UI translati
 ## Building the QGIS Plugin ZIP
 The QGIS Official Plugin Repository requires a single top-level folder (`FieldBridge_LangPack/`) inside the ZIP archive without `.git` or cache files:
 
-##Screenshots
+## Screenshots
+
 <img width="822" height="672" alt="original_plugin_view" src="https://github.com/user-attachments/assets/fdf68b35-c9f6-49a3-b5d6-52bf540a2d4e" />
 <img width="822" height="672" alt="plugin_with_langpack" src="https://github.com/user-attachments/assets/4df71b28-f830-4456-8ba9-98a6910dbc72" />
 
